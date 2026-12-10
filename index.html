@@ -314,5 +314,9 @@ Seu navegador não consegue reproduzir este vídeo.
     }
   })();
 </script>
+<!-- Meta Pixel: registra o clique em comprar -->
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="chk.eduzz.com"]');if(a&&window.fbq)fbq('track','InitiateCheckout');},true);
+</script>
 </body>
 </html>
